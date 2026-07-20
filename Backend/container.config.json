@@ -1,0 +1,15 @@
+{
+  "name": "atelier-indigo-backend",
+  "description": "蓝染衣橱 · 服装店库存管理后端",
+  "containerPort": 80,
+  "envParams": {
+    "FLASK_ENV": "production",
+    "SECRET_KEY": "change-this-to-a-real-random-string",
+    "DATABASE_URL": "mysql+pymysql://你的云数据库用户名:密码@host:3306/atelier?charset=utf8mb4",
+    "LOG_LEVEL": "INFO"
+  },
+  "cpu": 0.5,
+  "mem": 1.0,
+  "minNum": 1,
+  "maxNum": 3
+}

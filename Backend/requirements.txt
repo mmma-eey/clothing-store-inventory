@@ -1,0 +1,37 @@
+# ============================================================
+# 蓝染衣橱 · 后端依赖
+# Flask + SQLAlchemy + Marshmallow + Swagger + 测试
+# ============================================================
+
+# -------------------- Web Framework --------------------
+Flask==3.1.0
+Flask-Cors==5.0.1
+
+# -------------------- Database --------------------
+Flask-SQLAlchemy==3.1.1
+Flask-Migrate==4.1.0
+
+# -------------------- Serialization & Validation --------------------
+marshmallow==3.23.2
+marshmallow-sqlalchemy==1.1.0
+
+# -------------------- API Documentation (CDN Swagger UI, zero-dependency) --------------------
+# Swagger UI served from unpkg CDN via /docs/ route — no pip package needed
+
+# -------------------- Utilities --------------------
+python-dotenv==1.1.0
+click==8.1.8
+
+# -------------------- Testing --------------------
+pytest==8.3.4
+pytest-cov==6.1.1
+pytest-flask==1.3.0
+
+# -------------------- Database Driver --------------------
+pymysql==1.1.1
+
+# -------------------- Object Storage (Tencent COS) --------------------
+cos-python-sdk-v5==1.9.34
+
+# -------------------- Production Server --------------------
+gunicorn==23.0.0
